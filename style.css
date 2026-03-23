@@ -90,32 +90,34 @@ body {
 }
 
 .social-links a.icon-scholar {
-  color: #4285f4;
+  color: #000000;
 }
-
 .social-links a.icon-scholar:hover,
 .social-links a.icon-scholar:focus-visible {
-  color: #3367d6;
+  color: #004182;
 }
 
 .social-links a.icon-linkedin {
-  color: #0a66c2;
+  color: #000000;
 }
-
 .social-links a.icon-linkedin:hover,
 .social-links a.icon-linkedin:focus-visible {
   color: #004182;
 }
 
-.social-links a.icon-github,
-.social-links a.icon-github:hover,
-.social-links a.icon-github:focus-visible {
+.social-links a.icon-github {
   color: #000000;
 }
-.social-links a.icon-x,
+.social-links a.icon-github:hover,
+.social-links a.icon-github:focus-visible {
+  color: #004182;
+}
+.social-links a.icon-x {
+  color: #000000;
+}
 .social-links a.icon-x:hover,
 .social-links a.icon-x:focus-visible {
-  color: #000000;
+  color: #004182;
 }
 
 .social-links svg {
