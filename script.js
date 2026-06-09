@@ -1,3 +1,49 @@
+const THEME_KEY = "theme";
+
+function getStoredTheme() {
+  try {
+    return localStorage.getItem(THEME_KEY);
+  } catch {
+    return null;
+  }
+}
+
+function applyTheme(theme) {
+  const root = document.documentElement;
+  if (theme === "dark") {
+    root.setAttribute("data-theme", "dark");
+  } else {
+    root.removeAttribute("data-theme");
+  }
+  const btn = document.getElementById("theme-toggle");
+  if (!btn) return;
+  const isDark = theme === "dark";
+  btn.setAttribute("aria-pressed", isDark ? "true" : "false");
+  btn.setAttribute("aria-label", isDark ? "Use light theme" : "Use dark theme");
+  btn.title = isDark ? "Light mode" : "Dark mode";
+}
+
+function initThemeToggle() {
+  let theme = getStoredTheme();
+  if (theme !== "light" && theme !== "dark") {
+    theme = "light";
+  }
+  applyTheme(theme);
+
+  const btn = document.getElementById("theme-toggle");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    const next =
+      document.documentElement.getAttribute("data-theme") === "dark"
+        ? "light"
+        : "dark";
+    applyTheme(next);
+    try {
+      localStorage.setItem(THEME_KEY, next);
+    } catch {}
+  });
+}
+
 function inlineMd(t) {
   return t
     .replace(/&/g, "&amp;")
@@ -23,6 +69,7 @@ function pubHtml(item) {
 }
 
 async function init() {
+  initThemeToggle();
   const [bioText, newsText, pubs] = await Promise.all([
     fetch("bio.md").then((r) => r.text()),
     fetch("news.md").then((r) => r.text()),

@@ -3,11 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Matthew Liu | Stanford University</title>
+    <meta name="description" content="Matthew Liu is a Computer Science Ph.D. student at Stanford University working on computational biology, genomics, and machine learning.">
+    <title>Matthew Liu | Computer Science Ph.D. Student at Stanford University</title>
     <link rel="icon" type="image/png" href="assets/icon.png" />
     <link rel="stylesheet" href="style.css" />
+    <script>
+      (function () {
+        try {
+          var s = localStorage.getItem("theme");
+          if (s === "light" || s === "dark") {
+            document.documentElement.setAttribute("data-theme", s);
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
+    <button
+      type="button"
+      class="theme-toggle"
+      id="theme-toggle"
+      aria-pressed="false"
+      aria-label="Use dark theme"
+      title="Dark mode"
+    >
+      <svg
+        class="theme-icon theme-icon-moon"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+      </svg>
+      <svg
+        class="theme-icon theme-icon-sun"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        aria-hidden="true"
+      >
+        <circle cx="12" cy="12" r="4" />
+        <line x1="12" y1="1" x2="12" y2="3" />
+        <line x1="12" y1="21" x2="12" y2="23" />
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+        <line x1="1" y1="12" x2="3" y2="12" />
+        <line x1="21" y1="12" x2="23" y2="12" />
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+      </svg>
+    </button>
     <main id="top" class="container">
       <!-- Profile / Intro -->
       <section class="intro-section" aria-labelledby="name-heading">
@@ -59,7 +110,7 @@
             </a>
             <a
               class="icon-github"
-              href="https://github.com/matthewliu801"
+              href="https://github.com/matthewjzliu"
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
@@ -85,13 +136,36 @@
                 />
               </svg>
             </a>
+            <a
+              class="icon-cv"
+              href="assets/Matthew_Liu_CV.pdf"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="CV"
+              title="CV"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm-1 2 5 5h-5V4Z"
+                />
+                <text
+                  x="12"
+                  y="17"
+                  text-anchor="middle"
+                  fill="var(--bg)"
+                  font-size="7"
+                  font-weight="700"
+                  font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+                >CV</text>
+              </svg>
+            </a>
           </div>
         </div>
       </section>
 
       <!-- Bio -->
       <section id="home" class="content-section" aria-labelledby="home-heading">
-        <h2 id="home-heading">About Me</h2>
+        <h2 id="home-heading">About me</h2>
         <div id="bio-content" class="readable-text"></div>
       </section>
 
@@ -102,7 +176,7 @@
         aria-labelledby="publications-heading"
       >
         <h2 id="publications-heading">Publications</h2>
-        <ol id="publications-list" class="pub-list" reversed></ol>
+        <ol id="publications-list" class="pub-list"></ol>
       </section>
 
       <!-- News -->

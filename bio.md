@@ -1,3 +1,3 @@
-I am a first-year Ph.D. student in the Computer Science department at Stanford University, where I am fortunate to be advised by [Brian Hie](https://brianhie.com/) in the [Laboratory of Evolutionary Design](https://evodesign.org/). My research uses machine learning to develop models for biology, with applications in sequence design and disease biology.
+I am a first-year Ph.D. student in the Computer Science department at Stanford University, where I am fortunate to be advised by [Brian Hie](https://brianhie.com/) and work with [Yejin Choi](https://yejinc.github.io/) in the [Laboratory of Evolutionary Design](https://evodesign.org/). My research develops language models for biology, with applications to synthetic and disease biology.
 
 Previously, I was an undergraduate at UC Berkeley, where I studied computer science, applied math, and statistics.

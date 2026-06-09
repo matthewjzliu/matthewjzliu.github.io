@@ -1,2 +1,2 @@
-- 02/26 Preprint on deep models of protein evolution is released!
+- 02/26 Preprint on [deep models of protein evolution](https://www.biorxiv.org/content/10.64898/2026.02.19.706898v1) is released!
 - 09/25 Starting my PhD at Stanford!
