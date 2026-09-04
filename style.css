@@ -2,8 +2,8 @@
   --bg: #ffffff;
   --text: #000000;
   --muted: #2f2c2c;
-  --link: #2c85df;
-  --link-hover: #0169c9;
+  --link: #084f96;
+  --link-hover: #00386c;
   --intro-heading-color: var(--text);
   --intro-meta-color: var(--muted);
   --intro-icon-color: var(--text);
@@ -21,8 +21,8 @@ html {
 
 body {
   margin: 0;
-  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
-    sans-serif;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica,
+    Arial, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;

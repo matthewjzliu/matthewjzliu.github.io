@@ -23,37 +23,54 @@ function pubHtml(item) {
 }
 
 async function init() {
-  const [bioText, newsText, pubs] = await Promise.all([
-    fetch("bio.md").then((r) => r.text()),
-    fetch("news.md").then((r) => r.text()),
-    fetch("publications.json").then((r) => r.json()),
-  ]);
+  const lastUpdated = document.getElementById("last-updated-date");
+  if (lastUpdated) {
+    lastUpdated.textContent = new Date(document.lastModified).toLocaleDateString(
+      undefined,
+      { year: "numeric", month: "short", day: "numeric" }
+    );
+  }
 
-  document.getElementById("bio-content").innerHTML = bioText
-    .split(/\n\s*\n/)
-    .map((p) => p.trim())
-    .filter(Boolean)
-    .map((p) => `<p>${inlineMd(p)}</p>`)
-    .join("");
+  const bioEl = document.getElementById("bio-content");
+  const newsList = document.getElementById("news-list");
+  const publicationsList = document.getElementById("publications-list");
 
-  const newsItems = newsText
-    .split("\n")
-    .map((l) => l.trim())
-    .filter((l) => l.startsWith("- "))
-    .map((l) => l.slice(2).trim())
-    .filter(Boolean);
-  document.getElementById("news-list").innerHTML = newsItems
-    .map((item) => `<li>${inlineMd(item)}</li>`)
-    .join("");
+  if (bioEl) {
+    fetch("bio.md")
+      .then((r) => r.text())
+      .then((bioText) => {
+        bioEl.innerHTML = bioText
+          .split(/\n\s*\n/)
+          .map((p) => p.trim())
+          .filter(Boolean)
+          .map((p) => `<p>${inlineMd(p)}</p>`)
+          .join("");
+      });
+  }
 
-  document.getElementById("publications-list").innerHTML = pubs.map(pubHtml).join("");
+  if (newsList) {
+    fetch("news.md")
+      .then((r) => r.text())
+      .then((newsText) => {
+        const newsItems = newsText
+          .split("\n")
+          .map((l) => l.trim())
+          .filter((l) => l.startsWith("- "))
+          .map((l) => l.slice(2).trim())
+          .filter(Boolean);
+        newsList.innerHTML = newsItems
+          .map((item) => `<li>${inlineMd(item)}</li>`)
+          .join("");
+      });
+  }
 
-  document.getElementById("last-updated-date").textContent =
-    new Date(document.lastModified).toLocaleDateString(undefined, {
-      year: "numeric",
-      month: "short",
-      day: "numeric",
-    });
+  if (publicationsList) {
+    fetch("publications.json")
+      .then((r) => r.json())
+      .then((pubs) => {
+        publicationsList.innerHTML = pubs.map(pubHtml).join("");
+      });
+  }
 }
 
 init();
