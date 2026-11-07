@@ -1,3 +1,4 @@
-- 08/26 I was chosen for the [Stanford HAI Data Science fellowship](https://datascience.stanford.edu/programs/stanford-hai-data-science-scholars-program)!
+- 09/26 Our preprint on [few shot learning of regulatory element design](https://www.biorxiv.org/content/10.64898/2026.10.28.762639v1) is out!
+- 08/26 I was chosen for the [Stanford HAI Data Science fellowship](https://hai.stanford.edu/research/fellowship-programs#scholars)!
 - 02/26 Preprint on [deep models of protein evolution](https://www.biorxiv.org/content/10.64898/2026.02.19.706898v1) is released!
 - 09/25 Starting my PhD at Stanford!

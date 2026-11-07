@@ -59,7 +59,12 @@ async function init() {
           .map((l) => l.slice(2).trim())
           .filter(Boolean);
         newsList.innerHTML = newsItems
-          .map((item) => `<li>${inlineMd(item)}</li>`)
+          .map((item) => {
+            const m = item.match(/^(\d{2}\/\d{2})\s+(.*)$/);
+            return m
+              ? `<li><span class="news-date">${m[1]}</span>${inlineMd(m[2])}</li>`
+              : `<li>${inlineMd(item)}</li>`;
+          })
           .join("");
       });
   }

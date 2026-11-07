@@ -1,6 +1,13 @@
 [
   {
-    "authors": "Antoine Koehl*, Sebastian Prillo*, Matthew Liu, Junhao Xiong, Lillian Weng, David F. Savage, Yun S. Song (*Equal contribution)",
+    "authors": "Yukun A. Hao, Matthew Liu*, Divya Nori*, Garyk Brixi*, Thomas Lau, Charu A. Ramakrishnan, Daniel Chang, Ryan Park, William E. Allen, Brian Hie",
+    "title": "Few-shot regulatory sequence design with a genomic language model",
+    "venue": "bioRxiv",
+    "year": 2026,
+    "pdf": "https://www.biorxiv.org/content/10.64898/2026.10.28.762639v1"
+  },
+  {
+    "authors": "Antoine Koehl*, Sebastian Prillo*, Matthew Liu, Junhao Xiong, Lillian Weng, David F. Savage, Yun S. Song",
     "title": "Deep models of protein evolution in time generate realistic evolutionary trajectories and functional proteins",
     "venue": "bioRxiv",
     "year": 2026,

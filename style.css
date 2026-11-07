@@ -119,12 +119,12 @@ body {
 
 /* Content sections */
 .content-section {
-  padding: 0.45rem 0 0.25rem;
+  padding: 0.25rem 0 0.1rem;
 }
 
 .content-section h2 {
   font-size: 1.25rem;
-  margin-bottom: 0.7rem;
+  margin-bottom: 0.5rem;
   font-weight: normal;
 }
 
@@ -134,6 +134,10 @@ body {
 
 .readable-text p {
   margin: 0 0 0.9rem;
+}
+
+.readable-text p:last-child {
+  margin-bottom: 0;
 }
 
 .pub-list {
@@ -146,6 +150,10 @@ body {
   margin-bottom: 0.85rem;
 }
 
+.pub-list li:last-child {
+  margin-bottom: 0;
+}
+
 .news-list {
   margin: 0;
   padding-left: 1.25rem;
@@ -154,6 +162,14 @@ body {
 
 .news-list li {
   margin-bottom: 0.5rem;
+}
+
+.news-list li:last-child {
+  margin-bottom: 0;
+}
+
+.news-date {
+  margin-right: 0.5rem;
 }
 
 .last-updated {
