@@ -4,13 +4,20 @@
     "title": "Few-shot regulatory sequence design with a genomic language model",
     "venue": "bioRxiv",
     "year": 2026,
-    "pdf": "https://www.biorxiv.org/content/10.64898/2026.10.28.762639v1"
+    "pdf": "https://www.biorxiv.org/content/10.64898/2026.10.28.762639v2"
   },
   {
-    "authors": "Antoine Koehl*, Sebastian Prillo*, Matthew Liu, Junhao Xiong, Lillian Weng, David F. Savage, Yun S. Song",
-    "title": "Deep models of protein evolution in time generate realistic evolutionary trajectories and functional proteins",
+    "authors": "Garyk Brixi*, Yukun A. Hao*, Divya Nori, Aditi Merchant, Talal Widatalla, Samuel H. King, Katie E. Shalvarjian, Matthew Liu, Dan M. Park, Brian Hie",
+    "title": "Efficient biological design via genomic in-context learning",
     "venue": "bioRxiv",
     "year": 2026,
-    "pdf": "https://www.biorxiv.org/content/10.64898/2026.02.19.706898v1"
+    "pdf": "https://www.biorxiv.org/content/10.64898/2026.10.28.762643v1"
+  },
+  {
+    "authors": "Antoine Koehl*, Sebastian Prillo*, Yufan Cao, Matthew Liu, Junhao Xiong, Lillian Weng, David F. Savage, Yun S. Song",
+    "title": "A general framework for modelling realistic protein evolution in time",
+    "venue": "Nature",
+    "year": 2026,
+    "pdf": "https://www.nature.com/articles/s41586-026-11370-1"
   }
 ]

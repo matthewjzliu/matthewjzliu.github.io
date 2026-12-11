@@ -1,4 +1,5 @@
-- 09/26 Our preprint on [few shot learning of regulatory element design](https://www.biorxiv.org/content/10.64898/2026.10.28.762639v1) is out!
+- 12/26 [PEINT](https://www.nature.com/articles/s41586-026-11370-1) is out in Nature!
+- 10/26 Our preprints on [few-shot learning of regulatory element design](https://www.biorxiv.org/content/10.64898/2026.10.28.762639v2) and [efficient biological design with genomic ICL](https://www.biorxiv.org/content/10.64898/2026.10.28.762643v1) are out!
 - 08/26 I was chosen for the [Stanford HAI Data Science fellowship](https://hai.stanford.edu/research/fellowship-programs#scholars)!
 - 02/26 Preprint on [deep models of protein evolution](https://www.biorxiv.org/content/10.64898/2026.02.19.706898v1) is released!
 - 09/25 Starting my PhD at Stanford!

@@ -1,0 +1,215 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\usepackage[left=1in,right=1in,top=1in,bottom=1in]{geometry}
+\renewcommand{\baselinestretch}{1.12}
+\renewcommand{\arraystretch}{1.12}
+
+\usepackage{hyperref}
+\usepackage{xcolor}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=black,
+  citecolor=black
+}
+
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{ragged2e}
+
+\pagenumbering{gobble}
+
+\sloppy
+\emergencystretch=1.5em
+
+\newlength{\LeftColW}
+\newlength{\ColGap}
+\setlength{\LeftColW}{1in}
+\setlength{\ColGap}{14pt}
+\setlength{\tabcolsep}{0pt}
+
+\newcolumntype{L}{>{\RaggedLeft\arraybackslash}p{\LeftColW}}
+\newcolumntype{R}{>{\RaggedRight\arraybackslash}p{\dimexpr\textwidth-\LeftColW-\ColGap\relax}}
+
+\newcommand{\cvlabel}[1]{%
+  \parbox[t]{\LeftColW}{%
+    \raggedleft\scshape\large
+    #1
+  }%
+}
+\newcommand{\cvrow}[2]{\cvlabel{#1} & #2 \\}
+\newcommand{\cvcont}[1]{ & #1 \\}
+\newcommand{\cvspace}{\vspace{8pt}}
+\newcommand{\cvgap}{\vspace{12pt}}
+
+\newcommand{\safehref}[2]{\href{\detokenize{#1}}{#2}}
+\newcommand{\cvcontactlink}[2]{\href{\detokenize{#1}}{\color{blue}#2}}
+
+\newcommand{\cvline}[2]{%
+  \noindent\makebox[\linewidth][l]{%
+    #1\hfill #2%
+  }\par
+}
+\newcommand{\cvblock}[1]{%
+  \begin{minipage}[t]{\linewidth}\raggedright #1 \end{minipage}%
+}
+
+\newenvironment{cvitems}{%
+  \begin{list}{}{%
+    \setlength{\leftmargin}{1.25em}%
+    \setlength{\labelwidth}{0pt}%
+    \setlength{\labelsep}{0pt}%
+    \setlength{\itemsep}{2pt}%
+    \setlength{\parsep}{0pt}%
+    \setlength{\topsep}{2pt}%
+  }%
+}{%
+  \end{list}%
+}
+\newcommand{\cvitem}[1]{\item[] #1}
+\newcommand{\cventry}[2]{\item[] \makebox[\linewidth][l]{#1\hfill #2}}
+
+\newcommand{\pubentry}[4]{%
+  \cvblock{%
+    \textbf{#1}. #2.
+    \textit{#3.}
+    \safehref{#4}{[paper]}%
+  }%
+}
+
+\newcommand{\cvname}[1]{%
+  \begin{center}
+    {\scshape\Large #1}\\
+    \noindent\rule{\textwidth}{0.4pt}
+  \end{center}
+}
+
+\begin{document}
+
+\cvname{Matthew Liu}
+
+\begin{longtable}{@{}L@{\hspace{\ColGap}}R@{}}
+
+\cvrow{Contact}{%
+  \cvblock{%
+    Email: \cvcontactlink{mailto:matthew.liu@cs.stanford.edu}{matthew.liu@cs.stanford.edu}\\
+    Homepage: \cvcontactlink{https://matthewjzliu.github.io}{matthewjzliu.github.io}\\
+  }%
+  \cvgap
+}
+
+\cvrow{Education}{%
+  \cvblock{%
+    \cvline{\textbf{Stanford University}}{Stanford, CA}
+    \cvline{Ph.D. in Computer Science}{2025 -- present}
+    Advisors: \safehref{https://brianhie.com/}{Brian Hie} and \safehref{https://yejinc.github.io/}{Yejin Choi}
+    \cvspace
+
+    \cvline{\textbf{University of California, Berkeley}}{Berkeley, CA}
+    \cvline{B.A.s in Applied Mathematics, Computer Science, Statistics}{2020 -- 2025}
+    \cvgap
+  }%
+}
+
+\cvrow{Research\\Experience}{%
+  \cvblock{%
+    \cvline{\safehref{https://www.cs.stanford.edu/}{\textbf{Stanford University}}\textbf{,} \safehref{https://arcinstitute.org/}{\textbf{Arc Institute}}}{Palo Alto, CA}
+    Graduate Student Researcher \hfill 2025 -- present
+    \cvspace
+
+    \cvline{\safehref{https://bair.berkeley.edu/}{\textbf{Berkeley Artificial Intelligence Research}}}{Berkeley, CA}
+    Undergraduate Student Researcher \hfill 2023 -- 2025
+    \cvgap
+  }%
+}
+
+\cvrow{Professional\\Experience}{%
+  \cvblock{%
+    \cvline{\safehref{https://sunscreen.tech/}{\textbf{Sunscreen Tech}}}{Seattle, WA}
+    Software Engineering Intern \hfill Summer 2023
+    \cvspace
+
+    \cvline{\safehref{https://www.consumerfinance.gov/}{\textbf{Consumer Financial Protection Bureau}}}{Washington, D.C.}
+    Research Intern \hfill Summer 2022
+    \cvgap
+  }%
+}
+
+\cvrow{Publications\\and\\Preprints}{%
+  \pubentry
+      {Few-shot regulatory sequence design with a genomic language model}
+      {Y.~A.~Hao, \underline{M.~Liu}*, D.~Nori*, G.~Brixi*, T.~Lau, C.~A.~Ramakrishnan, D.~Chang, R.~Park, W.~E.~Allen, B.~Hie}
+      {bioRxiv, 2026}
+      {https://www.biorxiv.org/content/10.64898/2026.10.28.762639v2}
+
+  \par\vspace{4pt}
+
+  \pubentry
+      {Efficient biological design via genomic in-context learning}
+      {G.~Brixi*, Y.~A.~Hao*, D.~Nori, A.~Merchant, T.~Widatalla, S.~H.~King, K.~E.~Shalvarjian, \underline{M.~Liu}, D.~M.~Park, B.~Hie}
+      {bioRxiv, 2026}
+      {https://www.biorxiv.org/content/10.64898/2026.10.28.762643v1}
+
+  \par\vspace{4pt}
+
+  \pubentry
+    {A general framework for modelling realistic protein evolution in time}
+    {A.~Koehl*, S.~Prillo*, Y.~Cao, \underline{M.~Liu}, J.~Xiong, L.~Weng, D.~F.~Savage, Y.~S.~Song}
+    {Nature, 2026}
+    {https://www.nature.com/articles/s41586-026-11370-1}
+
+  *equal contribution
+  \cvgap
+}
+
+\cvrow{Honors\\and\\Awards}{%
+  \cvblock{%
+    \cvline{Stanford HAI Data Science Fellowship}{2026}
+    \cvline{Phi Beta Kappa, UC Berkeley}{2025}
+    \cvline{Outstanding MPS Scholars Mentor}{2025}
+    \cvline{L\&S Summer Undergraduate Research Fellowship}{2024}
+    \cvline{Upsilon Pi Epsilon, UC Berkeley}{2023}
+    \cvline{Outstanding Undergraduate Student Instructor}{2022}
+    \cvgap
+  }%
+}
+
+\cvrow{Teaching\\Experience}{%
+  \cvblock{%
+    \textbf{UC Berkeley}\par
+    Undergraduate Student Instructor\par
+    \begin{cvitems}
+      \cvitem{MATH 54: Linear Algebra \& Differential Equations (Fall 2023, Spring 2024)}
+      \cvitem{MATH 1A: Calculus I (Fall 2022, Spring 2023)}
+    \end{cvitems}
+    Reader/Tutor\par
+    \begin{cvitems}
+      \cvitem{CS 176: Algorithms for Computational Biology (Spring 2025)}
+      \cvitem{STAT 134: Concepts of Probability (Fall 2021, Spring 2022)}
+    \end{cvitems}
+    \cvgap
+  }%
+}
+
+\cvrow{Service\\and\\Outreach}{%
+  \cvblock{%
+    \textbf{Reviewer}\par
+    \begin{cvitems}
+      \cventry{ICML 2026 GenBio Workshop}{2026}
+    \end{cvitems}
+    \textbf{Mentor}\par
+    \begin{cvitems}
+      \cventry{Stanford CS Undergraduate Mentoring Program}{2025 -- present}
+      \cventry{\safehref{https://www.cs.stanford.edu/admissions-student-resources}{Stanford CS PhD Student-Applicant Support Program}}{2025, 2026}
+      \cventry{\safehref{https://codetophd.github.io/}{Code to PhD} Office Hours Host}{2025 -- present}
+      \cventry{UC Berkeley \safehref{https://mpsscholars.berkeley.edu/home}{MPS Scholars}}{2022 -- 2025}
+    \end{cvitems}
+  }%
+}
+
+\end{longtable}
+\end{document}

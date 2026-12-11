@@ -1,0 +1,7 @@
+# LaTeX build artifacts — regenerated on every compile, not worth tracking.
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
